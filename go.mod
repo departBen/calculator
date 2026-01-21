@@ -1,4 +1,4 @@
-module calculator
+module github.com/departBen/calculator.git
 
 go 1.25
 
